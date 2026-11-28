@@ -4,7 +4,7 @@ Each card lists the Java and Python split, tech stack, design patterns, system d
 
 ## 1. [Real-time Banking Fraud Detection](https://github.com/SaadShafi/enterprise-ai-fraud-detection)
 
-**Category:** Machine Learning - **Lead:** Both - **Year:** 1
+**Category:** Machine Learning - **Lead:** Both
 
 Event-driven fraud scoring for banking transactions: Kafka stream in, explainable ML decision out in under 50 ms.
 
@@ -19,7 +19,7 @@ Event-driven fraud scoring for banking transactions: Kafka stream in, explainabl
 
 ## 2. [Credit-Risk Scoring](https://github.com/SaadShafi/enterprise-ai-credit-risk)
 
-**Category:** Machine Learning - **Lead:** Python - **Year:** 3
+**Category:** Machine Learning - **Lead:** Python
 
 Calibrated, fair and explainable credit-risk scoring (probability of default) behind an auditable loan-decision API.
 
@@ -34,7 +34,7 @@ Calibrated, fair and explainable credit-risk scoring (probability of default) be
 
 ## 3. [Demand and Sales Forecasting](https://github.com/SaadShafi/enterprise-ai-demand-forecasting)
 
-**Category:** Machine Learning - **Lead:** Python - **Year:** 3
+**Category:** Machine Learning - **Lead:** Python
 
 Statistical, gradient-boosting and deep forecasters compared side by side, published through a scheduled enterprise reporting API.
 
@@ -49,7 +49,7 @@ Statistical, gradient-boosting and deep forecasters compared side by side, publi
 
 ## 4. [Scalable ML Pipeline on Spark (Lakehouse)](https://github.com/SaadShafi/enterprise-ai-spark-ml-pipeline)
 
-**Category:** Machine Learning - **Lead:** Java - **Year:** 2
+**Category:** Machine Learning - **Lead:** Java
 
 Medallion lakehouse with Spark (Java) ML pipelines, data-quality gates and MLflow tracking.
 
@@ -64,7 +64,7 @@ Medallion lakehouse with Spark (Java) ML pipelines, data-quality gates and MLflo
 
 ## 5. [Document AI for Bank Forms (OCR + Extraction)](https://github.com/SaadShafi/enterprise-ai-document-intelligence)
 
-**Category:** Deep Learning - **Lead:** Python - **Year:** 1
+**Category:** Deep Learning - **Lead:** Python
 
 Layout-aware extraction of structured fields from cheques, IDs and invoices, with human review for low-confidence fields.
 
@@ -79,7 +79,7 @@ Layout-aware extraction of structured fields from cheques, IDs and invoices, wit
 
 ## 6. [Object and Defect Detection](https://github.com/SaadShafi/enterprise-ai-object-detection)
 
-**Category:** Deep Learning - **Lead:** Python - **Year:** 3
+**Category:** Deep Learning - **Lead:** Python
 
 YOLO models trained in Python and served from Java with DJL and ONNX Runtime.
 
@@ -94,7 +94,7 @@ YOLO models trained in Python and served from Java with DJL and ONNX Runtime.
 
 ## 7. [Urdu / Roman-Urdu NLP](https://github.com/SaadShafi/enterprise-ai-urdu-nlp)
 
-**Category:** Deep Learning - **Lead:** Python - **Year:** 3
+**Category:** Deep Learning - **Lead:** Python
 
 Fine-tuned multilingual transformers for Urdu and Roman-Urdu sentiment and intent, published on Hugging Face.
 
@@ -109,7 +109,7 @@ Fine-tuned multilingual transformers for Urdu and Roman-Urdu sentiment and inten
 
 ## 8. [Skin-Tone-Aware Fashion Recommender](https://github.com/SaadShafi/enterprise-ai-fashion-recommender)
 
-**Category:** Deep Learning - **Lead:** Python - **Year:** 4
+**Category:** Deep Learning - **Lead:** Python
 
 Computer vision plus embedding retrieval to recommend outfits that suit the shopper, with privacy-first photo handling.
 
@@ -124,7 +124,7 @@ Computer vision plus embedding retrieval to recommend outfits that suit the shop
 
 ## 9. [Fine-tuned Domain LLM](https://github.com/SaadShafi/enterprise-ai-domain-llm)
 
-**Category:** LLM - **Lead:** Python - **Year:** 3
+**Category:** LLM - **Lead:** Python
 
 LoRA/QLoRA fine-tuning of an open model for a banking/support domain, with before-and-after evaluation.
 
@@ -139,7 +139,7 @@ LoRA/QLoRA fine-tuning of an open model for a banking/support domain, with befor
 
 ## 10. [LLM Evaluation and Guardrails Platform](https://github.com/SaadShafi/enterprise-ai-llm-guardrails)
 
-**Category:** LLM - **Lead:** Both - **Year:** 2
+**Category:** LLM - **Lead:** Both
 
 A gateway every LLM call passes through (PII redaction, prompt-injection filters, budgets, audit) plus an evaluation harness that gates CI.
 
@@ -154,7 +154,7 @@ A gateway every LLM call passes through (PII redaction, prompt-injection filters
 
 ## 11. [AI Product Spec / PRD Generator](https://github.com/SaadShafi/enterprise-ai-prd-generator)
 
-**Category:** LLM - **Lead:** Java - **Year:** 2
+**Category:** LLM - **Lead:** Java
 
 Turns meeting notes into PRDs, user stories, acceptance criteria and estimates, then pushes to JIRA after human approval.
 
@@ -169,7 +169,7 @@ Turns meeting notes into PRDs, user stories, acceptance criteria and estimates, 
 
 ## 12. [Banking Policy and Compliance Assistant (RAG)](https://github.com/SaadShafi/enterprise-ai-compliance-rag)
 
-**Category:** RAG - **Lead:** Java - **Year:** 1
+**Category:** RAG - **Lead:** Java
 
 Permission-aware RAG over banking regulations and internal policies, with citations, hybrid search, re-ranking and RAGAS evaluation.
 
@@ -184,7 +184,7 @@ Permission-aware RAG over banking regulations and internal policies, with citati
 
 ## 13. [Multimodal RAG over PDFs, Tables and Images](https://github.com/SaadShafi/enterprise-ai-multimodal-rag)
 
-**Category:** RAG - **Lead:** Python - **Year:** 4
+**Category:** RAG - **Lead:** Python
 
 RAG that understands tables, charts and images in documents and cites the page and region of every answer.
 
@@ -199,7 +199,7 @@ RAG that understands tables, charts and images in documents and cites the page a
 
 ## 14. [GraphRAG Knowledge Assistant](https://github.com/SaadShafi/enterprise-ai-graphrag)
 
-**Category:** RAG - **Lead:** Both - **Year:** 4
+**Category:** RAG - **Lead:** Both
 
 Knowledge-graph-augmented retrieval for multi-hop questions, compared against plain RAG.
 
@@ -214,7 +214,7 @@ Knowledge-graph-augmented retrieval for multi-hop questions, compared against pl
 
 ## 15. [Multi-Agent Software Delivery Team](https://github.com/SaadShafi/enterprise-ai-multi-agent-delivery)
 
-**Category:** Agentic AI - **Lead:** Python - **Year:** 1
+**Category:** Agentic AI - **Lead:** Python
 
 PM, Architect, Developer, QA and Reviewer agents that turn a feature request into a spec, code, tests and a pull request, with human approval gates.
 
@@ -229,7 +229,7 @@ PM, Architect, Developer, QA and Reviewer agents that turn a feature request int
 
 ## 16. [Agentic RPA for Back-Office Operations](https://github.com/SaadShafi/enterprise-ai-agentic-rpa)
 
-**Category:** Agentic AI - **Lead:** Java - **Year:** 2
+**Category:** Agentic AI - **Lead:** Java
 
 Durable workflows (Temporal / Camunda) with an LLM planner for reconciliation, KYC and invoice processing; maker-checker for money-moving steps.
 
